@@ -2,12 +2,12 @@
 
 [![PyPI version](https://img.shields.io/pypi/v/auroraview-dcc-shelves.svg)](https://pypi.org/project/auroraview-dcc-shelves/)
 [![Python versions](https://img.shields.io/pypi/pyversions/auroraview-dcc-shelves.svg)](https://pypi.org/project/auroraview-dcc-shelves/)
-[![License](https://img.shields.io/github/license/loonghao/auroraview-dcc-shelves.svg)](https://github.com/loonghao/auroraview-dcc-shelves/blob/main/LICENSE)
-[![CI](https://github.com/loonghao/auroraview-dcc-shelves/actions/workflows/pr-checks.yml/badge.svg)](https://github.com/loonghao/auroraview-dcc-shelves/actions/workflows/pr-checks.yml)
+[![License](https://img.shields.io/github/license/try-auroraview/auroraview-dcc-shelves.svg)](https://github.com/try-auroraview/auroraview-dcc-shelves/blob/main/LICENSE)
+[![CI](https://github.com/try-auroraview/auroraview-dcc-shelves/actions/workflows/pr-checks.yml/badge.svg)](https://github.com/try-auroraview/auroraview-dcc-shelves/actions/workflows/pr-checks.yml)
 
-[English](README.md)
+[English](README.md) · [AuroraView 官网](https://try-auroraview.github.io/zh/) · [核心仓库](https://github.com/try-auroraview/auroraview) · [llms.txt](https://try-auroraview.github.io/llms.txt)
 
-一个动态的、基于 YAML 配置的 DCC（数字内容创作）软件工具架系统，由 [AuroraView](https://github.com/loonghao/auroraview) 框架驱动。
+一个动态的、基于 YAML 配置的 DCC（数字内容创作）软件工具架系统，由 [AuroraView](https://github.com/try-auroraview/auroraview) 框架驱动。
 
 ![DCC Shelves 预览](docs/images/preview.gif)
 
@@ -252,7 +252,7 @@ AuroraView DCC Shelves 采用现代化深色主题，灵感来自 Apple 设计�
 
 ```bash
 # 克隆仓库
-git clone https://github.com/loonghao/auroraview-dcc-shelves.git
+git clone https://github.com/try-auroraview/auroraview-dcc-shelves.git
 cd auroraview-dcc-shelves
 
 # 安装依赖
@@ -295,8 +295,9 @@ MIT 许可证 - 详见 [LICENSE](LICENSE)。
 
 ## 🔗 相关项目
 
-- [AuroraView](https://github.com/loonghao/auroraview) - 驱动本项目的 WebView 框架
-- [AuroraView Maya Outliner](https://github.com/loonghao/auroraview-maya-outliner) - 另一个基于 AuroraView 的工具
+- [AuroraView](https://github.com/try-auroraview/auroraview) - 驱动本项目的 WebView 框架
+- [AuroraView Maya Outliner](https://github.com/try-auroraview/auroraview-maya-outliner) - 另一个基于 AuroraView 的工具
+- [AuroraView Gallery](https://github.com/try-auroraview/auroraview-gallery) - AuroraView 特性与组件交互式展示应用
 
 ## 📷 图片版权声明
 
