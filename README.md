@@ -2,12 +2,12 @@
 
 [![PyPI version](https://img.shields.io/pypi/v/auroraview-dcc-shelves.svg)](https://pypi.org/project/auroraview-dcc-shelves/)
 [![Python versions](https://img.shields.io/pypi/pyversions/auroraview-dcc-shelves.svg)](https://pypi.org/project/auroraview-dcc-shelves/)
-[![License](https://img.shields.io/github/license/loonghao/auroraview-dcc-shelves.svg)](https://github.com/loonghao/auroraview-dcc-shelves/blob/main/LICENSE)
-[![CI](https://github.com/loonghao/auroraview-dcc-shelves/actions/workflows/pr-checks.yml/badge.svg)](https://github.com/loonghao/auroraview-dcc-shelves/actions/workflows/pr-checks.yml)
+[![License](https://img.shields.io/github/license/try-auroraview/auroraview-dcc-shelves.svg)](https://github.com/try-auroraview/auroraview-dcc-shelves/blob/main/LICENSE)
+[![CI](https://github.com/try-auroraview/auroraview-dcc-shelves/actions/workflows/pr-checks.yml/badge.svg)](https://github.com/try-auroraview/auroraview-dcc-shelves/actions/workflows/pr-checks.yml)
 
-[中文文档](README_zh.md)
+[中文文档](README_zh.md) · [AuroraView Website](https://try-auroraview.github.io/) · [Core Repo](https://github.com/try-auroraview/auroraview) · [llms.txt](https://try-auroraview.github.io/llms.txt)
 
-A dynamic, YAML-configurable tool shelf system for DCC (Digital Content Creation) software, powered by the [AuroraView](https://github.com/loonghao/auroraview) framework.
+A dynamic, YAML-configurable tool shelf system for DCC (Digital Content Creation) software, powered by the [AuroraView](https://github.com/try-auroraview/auroraview) framework.
 
 ![DCC Shelves Preview](docs/images/preview.gif)
 
@@ -290,7 +290,7 @@ AuroraView DCC Shelves uses a modern dark theme inspired by Apple's design langu
 
 ```bash
 # Clone the repository
-git clone https://github.com/loonghao/auroraview-dcc-shelves.git
+git clone https://github.com/try-auroraview/auroraview-dcc-shelves.git
 cd auroraview-dcc-shelves
 
 # Install dependencies
@@ -333,8 +333,9 @@ Contributions are welcome! Please read our [Contributing Guide](CONTRIBUTING.md)
 
 ## 🔗 Related Projects
 
-- [AuroraView](https://github.com/loonghao/auroraview) - The WebView framework powering this project
-- [AuroraView Maya Outliner](https://github.com/loonghao/auroraview-maya-outliner) - Another AuroraView-based tool
+- [AuroraView](https://github.com/try-auroraview/auroraview) - The WebView framework powering this project
+- [AuroraView Maya Outliner](https://github.com/try-auroraview/auroraview-maya-outliner) - Another AuroraView-based tool
+- [AuroraView Gallery](https://github.com/try-auroraview/auroraview-gallery) - Interactive showcase of AuroraView features and components
 
 ## 📷 Image Credits
 
